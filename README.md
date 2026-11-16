@@ -1,57 +1,196 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Bonjour+👋;Je+suis+Frédéric+BALAGUEMA;Étudiant+en+informatique;Futur+développeur+IA+🚀;Bienvenue+sur+mon+profil+GitHub!" />
-</p>
+<!-- README de profil — Frédéric BALAGUEMA -->
 
-<img src="https://raw.githubusercontent.com/fredericbalaguema-ops/fredericbalaguema-ops/205f8f26aae9d51bfa99f6772bb5f9e3f3398e4f/file_00000000023c71fdb36e333814728204.png" width="100%" />
+<div align="center">
 
-# 👋 Bonjour, je suis Frédéric BALAGUEMA
+# Frédéric BALAGUEMA
 
-## 🚀 Technologies & Outils
+### Étudiant en Mathématiques-Informatique · Développeur Python · IA & Data Science
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Learning](https://img.shields.io/badge/Status-Learning-blue?style=for-the-badge)
+**Construire, comprendre et mettre la technologie au service de problèmes concrets.**
 
-🎓 Étudiant passionné par l'informatique, la programmation et l'intelligence artificielle.
+[![GitHub](https://img.shields.io/badge/GitHub-fredericbalaguema--ops-181717?style=for-the-badge&logo=github)](https://github.com/fredericbalaguema-ops)
+[![Localisation](https://img.shields.io/badge/Localisation-Bénin-008751?style=for-the-badge)](https://www.google.com/maps/place/B%C3%A9nin/)
+[![Email](https://img.shields.io/badge/Email-Me_contacter-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fredericbalaguema@gmail.com)
 
----
-
-## 🚀 À propos de moi
-- 🌱 J'apprends actuellement le langage **Java**
-- 🤖 Intéressé par l'Intelligence Artificielle
-- 💻 Membre d’un club d’IA
-- 🎯 Objectif : devenir ingénieur en IA
+</div>
 
 ---
 
-## 🛠️ Technologies en apprentissage
-- Java ☕
-- Git & GitHub
-- Programmation orientée objet
-- Python
-- data science
-- IA 
+## À propos
+
+Je suis **Frédéric BALAGUEMA**, étudiant en **Mathématiques-Informatique** à la Faculté des Sciences et Techniques (FAST) de Natitingou, au Bénin.
+
+Mon parcours se situe au croisement des mathématiques, de la programmation et de l'intelligence artificielle. J'aime comprendre les concepts en profondeur, expérimenter, puis les transformer en solutions concrètes.
+
+Je m'intéresse particulièrement à :
+
+- **L'intelligence artificielle et au Machine Learning** : apprentissage automatique, Deep Learning et réseaux de neurones.
+- **La Data Science** : analyse, exploration et valorisation des données.
+- **Le développement logiciel et web** : conception d'applications et programmation orientée objet.
+- **L'électronique embarquée et la robotique** : microcontrôleurs, capteurs, automatisation et prototypage.
+- **La modélisation mathématique** : systèmes dynamiques, équations différentielles et méthodes numériques.
+
+Je suis également stagiaire au **laboratoire d'intelligence artificielle du CAEB de Natitingou**, où je développe progressivement mes compétences en modélisation 3D, électronique embarquée et intelligence artificielle.
+
+Mon ambition : devenir un ingénieur capable de concevoir des solutions technologiques utiles, adaptées aux réalités africaines et particulièrement béninoises.
 
 ---
 
-## 📂 Mes projets
-- 🔹 Mon premier programme Java  
-👉 https://github.com/fredericbalaguema-ops/mon-premier-projet-java
+## Compétences et outils
+
+Les éléments ci-dessous représentent les technologies que j'ai étudiées, pratiquées ou que j'approfondis dans mes projets.
+
+### Langages de programmation
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white)
+
+### Data Science et intelligence artificielle
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+- Analyse et préparation de données
+- Machine Learning et Deep Learning
+- Compréhension et implémentation de réseaux de neurones
+- Modélisation mathématique et systèmes dynamiques
+
+### Développement et outils
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+### Systèmes embarqués et prototypage
+
+- ESP32 avec MicroPython
+- Raspberry Pi et programmation Python
+- Utilisation de capteurs et composants électroniques
+- Simulation de circuits avec Wokwi
+- Initiation à la modélisation et à l'impression 3D
 
 ---
-## 📫 Me contacter
-- Email : fredericbalaguema@gmail.com
+
+## Projets et expérimentations
+
+Voici quelques projets représentatifs de mon parcours. Certains sont réalisés, d'autres sont en cours de développement ou en phase de conception : leur statut est précisé pour refléter fidèlement leur avancement.
+
+### 1. DRONE-AI — Projet de drone agricole intelligent
+
+**Statut : conception et préparation du cahier des charges**
+
+Projet envisagé dans le cadre des activités du laboratoire d'IA du CAEB de Natitingou. L'objectif est d'explorer l'utilisation d'un drone, de capteurs et de techniques d'intelligence artificielle pour contribuer au suivi des cultures et à l'observation des parcelles agricoles.
+
+Pistes techniques : système embarqué, acquisition d'images, vision par ordinateur, géolocalisation et analyse de données.
+
+### 2. Réseau de neurones artificiel implémenté from scratch
+
+**Statut : projet académique réalisé**
+
+Travail pratique consacré à la compréhension du fonctionnement interne d'un réseau de neurones artificiel et à son implémentation sans s'appuyer entièrement sur une bibliothèque de Deep Learning.
+
+Notions explorées : propagation avant, calcul de l'erreur, rétropropagation du gradient et mise à jour des paramètres.
+
+### 3. TontinePro — Gestion numérique de tontines
+
+**Statut : développement en cours**
+
+Projet d'application web avec Django visant à faciliter la gestion des tontines : membres, cotisations, périodes, contributions et suivi des opérations.
+
+L'idée est de proposer une solution compréhensible et adaptée aux pratiques des associations et groupes d'épargne au Bénin.
+
+### 4. Travaux pratiques ESP32 / MicroPython
+
+**Statut : expérimentations réalisées et en progression**
+
+Une série de travaux pratiques pour apprendre l'électronique embarquée à partir de montages simples et de simulations :
+
+- Commande d'une LED avec une résistance.
+- Interaction avec un bouton-poussoir.
+- Commande de plusieurs LED.
+- Lecture d'un potentiomètre et conversion des valeurs analogiques.
+- Expérimentation avec une photorésistance (LDR).
+
+### 5. Voiture intelligente — Initiation à la robotique
+
+**Statut : prototype et expérimentations**
+
+Participation à un projet de voiture intelligente utilisant un Raspberry Pi, un châssis et des éléments imprimés en 3D. Les travaux ont notamment porté sur la programmation Python et les premiers essais de commande des moteurs et de suivi de ligne.
+
+### 6. BAF DIGITAL — Formation et accompagnement numérique
+
+**Statut : activité entrepreneuriale**
+
+BAF DIGITAL est une initiative que j'ai fondée pour accompagner les jeunes dans l'acquisition de compétences numériques et pratiques.
+
+Activités : initiation et formation aux outils informatiques, maintenance et optimisation d'ordinateurs, accompagnement numérique, graphisme et formation autour de projets digitaux et entrepreneuriaux.
+
 ---
 
-## 📊 Statistiques GitHub
+## Expériences et engagements
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=fredericbalaguema-ops&show_icons=true&theme=tokyonight)
+- **Laboratoire d'intelligence artificielle du CAEB — Natitingou** : stage et apprentissage pratique autour de l'IA, de la modélisation 3D et de l'électronique embarquée.
+- **Club d'IA du CAEB de Natitingou** : participation à des activités d'apprentissage, d'expérimentation et de réalisation de projets.
+- **BAF DIGITAL** : fondateur et formateur, avec un intérêt particulier pour la transmission de compétences numériques.
+- **AERZC** : engagement associatif en tant que Secrétaire général.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fredericbalaguema-ops&layout=compact&theme=tokyonight)
+---
 
-## 🐍 Contributions
+## Formation
 
-![snake gif](https://github.com/fredericbalaguema-ops/fredericbalaguema-ops/blob/output/github-contribution-grid-snake.svg)
+**Licence Mathématiques-Informatique — FAST, Université de Natitingou**
 
-⭐ Merci de visiter mon profil !
+Formation axée sur les mathématiques, l'informatique, la programmation, les probabilités, l'analyse et la modélisation.
+
+**Objectif académique :** poursuivre vers un master en informatique, avec une orientation Data Science et intelligence artificielle.
+
+---
+
+## Ce que j'apprends actuellement
+
+- Approfondir l'électronique embarquée avec ESP32 et MicroPython.
+- Progresser en modélisation 3D et en prototypage.
+- Développer des applications web avec Django et les technologies front-end.
+- Renforcer mes compétences en Machine Learning, Deep Learning et analyse de données.
+- Améliorer mon anglais technique et ma communication professionnelle.
+
+---
+
+## Quelques statistiques GitHub
+
+<div align="center">
+
+![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=fredericbalaguema-ops&show_icons=true&hide_border=true&theme=tokyonight)
+
+![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=fredericbalaguema-ops&layout=compact&hide_border=true&theme=tokyonight)
+
+</div>
+
+---
+
+## Me contacter
+
+Je suis ouvert aux échanges autour de l'intelligence artificielle, de la Data Science, du développement logiciel, de la robotique et des projets technologiques au Bénin.
+
+- **Email :** [fredericbalaguema@gmail.com](mailto:fredericbalaguema@gmail.com)
+- **GitHub :** [github.com/fredericbalaguema-ops](https://github.com/fredericbalaguema-ops)
+- **Localisation :** Natitingou / Bénin
+
+---
+
+<div align="center">
+
+*« Apprendre, expérimenter, construire et partager. »*
+
+Merci de visiter mon profil GitHub !
+
+</div>
