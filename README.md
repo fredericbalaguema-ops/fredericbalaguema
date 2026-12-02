@@ -12,6 +12,10 @@
 [![Localisation](https://img.shields.io/badge/Localisation-Bénin-008751?style=for-the-badge)](https://www.google.com/maps/place/B%C3%A9nin/)
 [![Email](https://img.shields.io/badge/Email-Me_contacter-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fredericbalaguema@gmail.com)
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=2F81F7&center=true&vCenter=true&width=760&lines=Bienvenue+sur+mon+espace+GitHub+%21;Passionn%C3%A9+par+l%27IA%2C+la+Data+Science+et+les+math%C3%A9matiques+appliqu%C3%A9es.;J%27apprends%2C+j%27exp%C3%A9rimente+et+je+construis+des+solutions+technologiques." alt="Bienvenue sur mon espace GitHub — IA, Data Science et mathématiques appliquées" />
+</a>
+
 </div>
 
 ---
@@ -32,13 +36,13 @@ Je m'intéresse particulièrement à :
 
 Je suis également stagiaire au **laboratoire d'intelligence artificielle du CAEB de Natitingou**, où je développe progressivement mes compétences en modélisation 3D, électronique embarquée et intelligence artificielle.
 
-Mon ambition : devenir un ingénieur capable de concevoir des solutions technologiques utiles, adaptées aux réalités africaines et particulièrement béninoises.
+Mon ambition : devenir un ingénieur capable de concevoir des solutions technologiques utiles, adaptées aux réalités africaines et particulièrement béninoises, avec un intérêt croissant pour la **Computer Vision**.
 
 ---
 
 ## Compétences et outils
 
-Les éléments ci-dessous représentent les technologies que j'ai étudiées, pratiquées ou que j'approfondis dans mes projets.
+Les éléments ci-dessous représentent les technologies que j'ai étudiées, pratiquées ou que j'approfondis dans mes projets. Les badges indiquent les outils utilisés ou explorés ; ils ne constituent pas tous une déclaration de maîtrise avancée.
 
 ### Langages de programmation
 
@@ -53,11 +57,14 @@ Les éléments ci-dessous représentent les technologies que j'ai étudiées, pr
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 - Analyse et préparation de données
-- Machine Learning et Deep Learning
-- Compréhension et implémentation de réseaux de neurones
+- Machine Learning : régressions linéaires et logistique, classification et évaluation de modèles
+- Deep Learning : réseaux de neurones multicouches (MLP) et réseaux convolutifs (CNN)
+- Propagation avant, rétropropagation du gradient et optimisation par descente de gradient
 - Modélisation mathématique et systèmes dynamiques
 
 ### Développement et outils
@@ -73,7 +80,7 @@ Les éléments ci-dessous représentent les technologies que j'ai étudiées, pr
 ### Systèmes embarqués et prototypage
 
 - ESP32 avec MicroPython
-- Raspberry Pi et programmation Python
+- Initiation à Raspberry Pi et à la programmation Python embarquée
 - Utilisation de capteurs et composants électroniques
 - Simulation de circuits avec Wokwi
 - Initiation à la modélisation et à l'impression 3D
@@ -90,15 +97,15 @@ Voici quelques projets représentatifs de mon parcours. Certains sont réalisés
 
 Projet envisagé dans le cadre des activités du laboratoire d'IA du CAEB de Natitingou. L'objectif est d'explorer l'utilisation d'un drone, de capteurs et de techniques d'intelligence artificielle pour contribuer au suivi des cultures et à l'observation des parcelles agricoles.
 
-Pistes techniques : système embarqué, acquisition d'images, vision par ordinateur, géolocalisation et analyse de données.
+Pistes techniques : acquisition d'images, vision par ordinateur, géolocalisation, système embarqué et analyse de données.
 
-### 2. Réseau de neurones artificiel implémenté from scratch
+### 2. Réseau de neurones artificiels — MLP from scratch et CNN
 
-**Statut : projet académique réalisé**
+**Statut : projet académique réalisé · Note obtenue : 18/20**
 
-Travail pratique consacré à la compréhension du fonctionnement interne d'un réseau de neurones artificiel et à son implémentation sans s'appuyer entièrement sur une bibliothèque de Deep Learning.
+Implémentation d'un réseau de neurones multicouche (MLP) à partir de zéro avec Python et NumPy, sans utiliser de bibliothèque de Deep Learning pour construire le modèle. Le travail couvre la propagation avant, la rétropropagation du gradient et l'optimisation des paramètres par descente de gradient.
 
-Notions explorées : propagation avant, calcul de l'erreur, rétropropagation du gradient et mise à jour des paramètres.
+Expérimentations menées sur les jeux de données Iris, MNIST et CIFAR-10. Le projet a ensuite été approfondi par la conception et l'entraînement d'un réseau de neurones convolutif (CNN) avec TensorFlow/Keras sur CIFAR-10.
 
 ### 3. TontinePro — Gestion numérique de tontines
 
@@ -119,6 +126,7 @@ Une série de travaux pratiques pour apprendre l'électronique embarquée à par
 - Commande de plusieurs LED.
 - Lecture d'un potentiomètre et conversion des valeurs analogiques.
 - Expérimentation avec une photorésistance (LDR).
+- Utilisation de capteurs tels que HC-SR04, PIR et DHT22.
 
 ### 5. Voiture intelligente — Initiation à la robotique
 
@@ -151,7 +159,7 @@ Activités : initiation et formation aux outils informatiques, maintenance et op
 
 Formation axée sur les mathématiques, l'informatique, la programmation, les probabilités, l'analyse et la modélisation.
 
-**Objectif académique :** poursuivre vers un master en informatique, avec une orientation Data Science et intelligence artificielle.
+**Objectif académique :** poursuivre vers une spécialisation en Data Science et intelligence artificielle, avec un intérêt particulier pour la Computer Vision.
 
 ---
 
@@ -161,6 +169,7 @@ Formation axée sur les mathématiques, l'informatique, la programmation, les pr
 - Progresser en modélisation 3D et en prototypage.
 - Développer des applications web avec Django et les technologies front-end.
 - Renforcer mes compétences en Machine Learning, Deep Learning et analyse de données.
+- Explorer davantage la vision par ordinateur.
 - Améliorer mon anglais technique et ma communication professionnelle.
 
 ---
